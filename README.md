@@ -21,7 +21,7 @@ Sistema inteligente para análise de dados de vale refeição com interface de c
 
 ```bash
 git clone <url-do-repositorio>
-cd AgenTech-main
+cd agentech2
 ```
 
 ### 3. Instale as dependências
@@ -53,7 +53,7 @@ USE_REAL_API=true
 ## 📁 Estrutura do Projeto
 
 ```
-AgenTech-main/
+agentech2/
 ├── consultar_ia.py          # Sistema principal de consulta IA
 ├── dados_vr.zip            # Dados de entrada (arquivos Excel)
 ├── VR_MENSAL_05_2025_FINAL.xlsx  # Arquivo processado final
@@ -176,5 +176,6 @@ Para contribuir com o projeto:
 5. Abra um Pull Request
 
 ## 📞 Suporte
+
 
 Para dúvidas ou problemas, entre em contato com a equipe de desenvolvimento.
